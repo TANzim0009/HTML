@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My practice website</title>
+    <meta charset="UTF-8">
+    <meta name="description" content="HTML practice">
+    <meta name="description" content="HTML practice">
+    <meta name="keyword" content="HTML, tutorial, practice">
+    <meta name="author" content="Tanzim">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <body bgcolor="lightgrey">
+       <ul style="background-color: black">
+        <li style="color: rgb(66, 135, 245)">pizza</li>
+        <li style="color: rgb(66, 135, 245)">burger</li>
+        <li style="color: rgb(66, 135, 245)">pasta</li>
+        <ul>
+            <li style="color: #4287f5">fries</li>
+            <li style="color: #4287f5">nuggets</li>
+            <li style="color: #4287f5">onion rings</li>
+        </ul>
+       </ul> 
+       <ol type="A">
+        <li style="color: white">apple</li>
+        <li style="color: white">banana</li>
+        <li style="color: white">cherry</li>
+       </ol>
+       <dl>
+        <dt style="color: #1db37c">HTML</dt>
+        <dd style="color: #075094">This adds structure to a webpage</dd>
+        <dt style="color: #1db37c">CSS</dt>
+        <dd style="color: #075094">This adds style to a webpage</dd>
+        <dt style="color: #1db37c">JavaScript</dt>
+        <dd style="color: #075094">This adds interactivity to a webpage</dd>
+       </dl>
+       <table bgcolor="black" width="700">
+        <tr bgcolor="grey">
+            <th width="100"> saturday</th>
+            <th width="100"> sunday</th>
+            <th width="100"> monday</th>
+            <th width="100"> tuesday</th>
+            <th width="100"> wednesday</th>
+            <th width="100"> thursday</th>
+            <th width="100"> friday</th>
+        </tr>
+        <tr bgcolor="lightgrey" align="center">
+            <th>closed</th>
+            <th>closed</th>
+            <th>9am-5pm</th>
+            <th>9am-5pm</th>
+            <th>9am-5pm</th>
+            <th>9am-5pm</th>
+            <th>9am-5pm</th>
+        </tr>
+       </table>
+       <h4 style="color:#1db37c">My exam is near</h4>
+       <h3 style="color:#1db37c">My preparation is not good</h3>
+       <br>
+       <hr>
+       <p style="color:#e30b21">Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit aspernatur ipsa deleniti quibusdam laborum praesentium odit iste dicta maiores? Nisi possimus aspernatur ut tenetur nobis architecto dicta quam eveniet totam!</p>
+    <!--span = adds markup to text or portion of a document -->
+    <!--div = defines a division or section of a document -->
+
+    <h1>Example</h1>
+    <p>This is an <span style="color:blue">example</span> of a span element.</p>
+    <div style="background-color:aquamarine">
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dignissimos nemo a, rerum corrupti ex asperiores, quasi quae suscipit mollitia enim autem sint doloremque dolore temporibus beatae amet illum facilis in.</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquid excepturi architecto ducimus porro sit, unde adipisci vero ea quasi, voluptate beatae. Adipisci voluptate ipsa quo quidem enim suscipit eveniet laborum.</p>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatibus suscipit totam voluptatem cupiditate rem. Officia veniam iste soluta voluptatum, tempora quasi ducimus qui similique neque, inventore provident magnam. Dignissimos, aperiam.</p>
+    </div>
+    <button style="background-color: lightsalmon; color:#075094; border: radius 5px;">
+        <a href="ad.html">Click Me</a>
+    </button>
+    <a href="https://www.google.com">
+    <button style="background-color: lightsalmon; color:#075094; border: radius 5px;">
+       click Me
+    </button> </a>  
+    <br><br>
+    <button onclick="doSomething()"style="background-color: lightsalmon; color:#075094; border: radius 5px;">
+       click Me
+    </button>
+    <p id="test">Hello</p>
+    <script>
+        function doSomething(){
+            document.getElementById("test").innerHTML="Goodbye";
+        }
+    </script>
+    </body>
+</html>
